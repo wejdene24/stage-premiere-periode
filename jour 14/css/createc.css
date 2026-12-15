@@ -1,0 +1,495 @@
+
+/* =========================================
+   CREATEC PAGE
+   Same visual identity as NOS PROJETS
+========================================= */
+
+/* COLORS */
+
+:root {
+  --createc-pink: #ff159d;
+  --createc-purple: #8a35ff;
+  --createc-cyan: #12dfff;
+  --createc-bg: #070822;
+  --createc-card: rgba(16, 17, 61, 0.92);
+  --createc-border: rgba(138, 53, 255, 0.35);
+}
+
+
+/* =========================================
+ HERO SECTION
+========================================= */
+
+.createc-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 76vh;
+  display: flex;
+  align-items: center;
+  padding: 130px 0 75px;
+
+  background:
+      radial-gradient(
+          ellipse at 18% 25%,
+          rgba(255, 21, 157, 0.16),
+          transparent 45%
+      ),
+      radial-gradient(
+          ellipse at 85% 75%,
+          rgba(18, 223, 255, 0.12),
+          transparent 40%
+      ),
+      linear-gradient(
+          125deg,
+          #070822,
+          #0d0f38 60%,
+          #160744
+      );
+
+  border-bottom: 1px solid rgba(138, 53, 255, 0.35);
+}
+
+.createc-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.16;
+
+  background-image:
+      linear-gradient(
+          rgba(255,255,255,.08) 1px,
+          transparent 1px
+      ),
+      linear-gradient(
+          90deg,
+          rgba(255,255,255,.08) 1px,
+          transparent 1px
+      );
+
+  background-size: 48px 48px;
+
+  mask-image: linear-gradient(
+      to bottom,
+      black,
+      transparent 90%
+  );
+}
+
+.createc-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* HERO KICKER */
+
+.createc-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  color: var(--createc-cyan);
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.createc-kicker::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+
+  background: var(--createc-pink);
+  box-shadow: 0 0 12px var(--createc-pink);
+}
+
+
+/* HERO TITLE */
+
+.createc-hero h1 {
+  color: #fff;
+  font-weight: 900;
+  line-height: 1.08;
+  font-size: clamp(2.7rem, 6vw, 5rem);
+  margin: 20px 0;
+  text-shadow: 0 0 22px rgba(138, 53, 255, 0.35);
+}
+
+.createc-gradient {
+  background: linear-gradient(
+      90deg,
+      var(--createc-pink),
+      var(--createc-purple) 55%,
+      var(--createc-cyan)
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
+/* HERO DESCRIPTION */
+
+.createc-hero .lead {
+  max-width: 650px;
+  color: #dfdcfc;
+  line-height: 1.85;
+}
+
+
+/* HERO IMAGE */
+
+.createc-hero-visual {
+  position: relative;
+  padding: 18px;
+
+  border: 1px solid var(--createc-border);
+  border-radius: 28px;
+
+  background: linear-gradient(
+      145deg,
+      rgba(20, 20, 67, 0.94),
+      rgba(9, 11, 46, 0.96)
+  );
+
+  box-shadow:
+      0 25px 80px rgba(0,0,0,.35),
+      0 0 45px rgba(138,53,255,.12);
+}
+
+.createc-hero-visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 19px;
+}
+
+.visual-caption {
+  position: absolute;
+  left: 34px;
+  bottom: 31px;
+
+  padding: 10px 16px;
+
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 12px;
+
+  color: white;
+  background: rgba(7,8,34,.88);
+
+  backdrop-filter: blur(10px);
+  font-weight: 700;
+}
+
+
+/* =========================================
+ GENERAL SECTIONS
+========================================= */
+
+.createc-section {
+  padding: 82px 0;
+}
+
+.createc-section.alt {
+  background: linear-gradient(
+      180deg,
+      rgba(22,25,53,.5),
+      rgba(9,12,27,.35)
+  );
+
+  border-top: 1px solid rgba(255,255,255,.04);
+  border-bottom: 1px solid rgba(255,255,255,.04);
+}
+
+
+/* SECTION TITLES */
+
+.createc-heading {
+  margin-bottom: 38px;
+}
+
+.createc-heading .eyebrow {
+  color: var(--createc-cyan);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.createc-heading h2 {
+  color: #fff;
+  font-size: clamp(1.8rem, 3.5vw, 2.65rem);
+  font-weight: 850;
+  margin: 10px 0 12px;
+}
+
+.createc-heading p {
+  color: #cfcbe8;
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+
+/* =========================================
+ CREATEC CARDS
+========================================= */
+
+.createc-card {
+  height: 100%;
+  padding: 30px;
+
+  border-radius: 24px;
+  border: 1px solid #5c31c9;
+
+  background: linear-gradient(
+      140deg,
+      #141443ef,
+      #090b2eef
+  );
+
+  box-shadow:
+      0 10px 35px rgba(0,0,0,.35),
+      inset 0 0 25px rgba(138,53,255,.12);
+
+  transition:
+      transform .28s ease,
+      border-color .28s ease,
+      box-shadow .28s ease;
+}
+
+.createc-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--createc-pink);
+
+  box-shadow:
+      0 14px 35px rgba(255,21,157,.2);
+}
+
+
+/* CARD ICON */
+
+.createc-icon {
+  width: 58px;
+  height: 58px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 17px;
+  margin-bottom: 20px;
+
+  color: white;
+  font-size: 1.55rem;
+
+  background: linear-gradient(
+      135deg,
+      var(--createc-pink),
+      var(--createc-purple)
+  );
+
+  box-shadow: 0 0 18px rgba(255,21,157,.3);
+}
+
+
+/* CARD TEXT */
+
+.createc-card h3 {
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.createc-card p,
+.createc-card li {
+  color: #dcd8f5;
+  line-height: 1.75;
+}
+
+.createc-card ul {
+  padding-left: 1.15rem;
+  margin-bottom: 0;
+}
+
+.createc-card li::marker {
+  color: var(--createc-pink);
+}
+
+
+/* =========================================
+ IMAGES
+========================================= */
+
+.createc-image {
+  width: 100%;
+  height: 459px;
+  
+
+  object-fit: cover;
+
+  border-radius: 22px;
+  border: 1px solid var(--createc-border);
+}
+
+
+/* =========================================
+ TAGS
+========================================= */
+
+.createc-tag {
+  display: inline-block;
+
+  margin: 5px 5px 0 0;
+  padding: 7px 12px;
+
+  border: 1px solid rgba(18,223,255,.35);
+  border-radius: 30px;
+
+  color: #e6e2ff;
+  background: rgba(18,223,255,.08);
+
+  font-size: .82rem;
+  font-weight: 650;
+}
+
+
+/* =========================================
+ STEPS
+========================================= */
+
+.createc-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+
+  counter-reset: method;
+}
+
+.createc-step {
+  position: relative;
+
+  padding: 25px 18px;
+  min-height: 190px;
+
+  border: 1px solid var(--createc-border);
+  border-radius: 18px;
+
+  background: linear-gradient(
+      145deg,
+      rgba(20,20,67,.94),
+      rgba(9,11,46,.96)
+  );
+
+  counter-increment: method;
+  transition: .3s ease;
+}
+
+.createc-step:hover {
+  transform: translateY(-5px);
+  border-color: var(--createc-cyan);
+}
+
+.createc-step::before {
+  content: "0" counter(method);
+
+  display: block;
+
+  color: var(--createc-pink);
+  font-size: 1.7rem;
+  font-weight: 900;
+
+  margin-bottom: 18px;
+}
+
+.createc-step h3 {
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.createc-step p {
+  color: #cbc7e6;
+  font-size: .92rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+
+/* =========================================
+ CALL TO ACTION
+========================================= */
+
+.createc-cta {
+  padding: 62px 24px;
+  text-align: center;
+
+  border-radius: 26px;
+  border: 1px solid rgba(138,53,255,.45);
+
+  background:
+      radial-gradient(
+          ellipse at top,
+          rgba(138,53,255,.2),
+          transparent 65%
+      ),
+      linear-gradient(
+          135deg,
+          #141443,
+          #090b2e
+      );
+
+  box-shadow: 0 12px 35px rgba(0,0,0,.25);
+}
+
+.createc-cta h2 {
+  color: white;
+  font-weight: 850;
+}
+
+.createc-cta p {
+  color: #cfcbe8;
+}
+
+
+/* =========================================
+ RESPONSIVE
+========================================= */
+
+@media (max-width: 991.98px) {
+
+  .createc-steps {
+      grid-template-columns: repeat(2, 1fr);
+  }
+
+  .createc-hero {
+      min-height: auto;
+  }
+}
+
+
+@media (max-width: 575.98px) {
+
+  .createc-section {
+      padding: 60px 0;
+  }
+
+  .createc-card {
+      padding: 23px;
+  }
+
+  .createc-steps {
+      grid-template-columns: 1fr;
+  }
+
+  .createc-step {
+      min-height: auto;
+  }
+
+  .createc-hero {
+      padding: 105px 0 60px;
+  }
+}

@@ -1,0 +1,351 @@
+
+/* ================================
+   PARTENAIRES PAGE
+================================ */
+
+.partners-hero {
+    min-height: 490px;
+    padding: 155px 0 90px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 30%, #8a35ff30, transparent 35%),
+        radial-gradient(circle at 85% 65%, #ff159d25, transparent 35%),
+        var(--bg);
+    display: flex;
+    align-items: center;
+}
+
+.partners-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.partners-eyebrow {
+    display: inline-block;
+    color: var(--cyan);
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.partners-eyebrow i {
+    margin-right: 8px;
+}
+
+.partners-hero h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.partners-hero h1 span,
+.section-heading h2 span,
+.cooperation-box h2 span {
+    background: linear-gradient(
+        90deg,
+        var(--pink),
+        var(--purple),
+        var(--cyan)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.partners-intro {
+    max-width: 720px;
+    margin: auto;
+    color: #c9c8df;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.hero-decoration {
+    position: absolute;
+    border: 2px solid #8a35ff40;
+    border-radius: 25px;
+    transform: rotate(35deg);
+    z-index: -1;
+}
+
+.decoration-one {
+    width: 120px;
+    height: 120px;
+    top: 15%;
+    left: 8%;
+}
+
+.decoration-two {
+    width: 75px;
+    height: 75px;
+    bottom: 15%;
+    right: 10%;
+    border-color: #ff159d55;
+}
+
+
+/* ================================
+   SECTION HEADING
+================================ */
+
+.partners-section {
+    padding: 80px 0;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: auto;
+}
+
+.section-tag {
+    color: var(--cyan);
+    font-size: 0.78rem;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    font-weight: 800;
+    margin: 17px 0;
+}
+
+.section-heading p {
+    color: #aaaacb;
+    line-height: 1.8;
+}
+
+
+/* ================================
+   PARTNER CARDS
+================================ */
+
+.partner-card {
+    height: 100%;
+    min-height: 390px;
+    padding: 0 25px 30px;
+    text-align: center;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #151644, #0d0e30);
+    border: 1px solid #8a35ff35;
+    transition: 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.partner-card::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    top: 0;
+    left: 0;
+    background: linear-gradient(
+        90deg,
+        var(--pink),
+        var(--purple),
+        var(--cyan)
+    );
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.partner-card:hover {
+    transform: translateY(-9px);
+    border-color: #ff159d90;
+    box-shadow: 0 12px 35px #8a35ff25;
+}
+
+.partner-card:hover::before {
+    opacity: 1;
+}
+
+
+/* LOGO CONTAINER */
+
+.partner-logo {
+    width: calc(100% + 50px);
+    height: 180px;
+    margin: 0 -25px 25px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 19px 19px 0 0;
+    overflow: hidden;
+    border: none;
+}
+
+/* LOGO IMAGE */
+
+.partner-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    transition: transform 0.35s ease;
+}
+
+/* Small zoom without cropping */
+
+.partner-card:hover .partner-logo img {
+    transform: scale(1.04);
+}
+
+
+/* ICON-ONLY LOGO */
+
+.partner-logo i {
+    font-size: 2.8rem;
+    color: #ae7aff;
+}
+
+
+/* LOGO COLOR VARIATIONS */
+
+.logo-pink {
+    box-shadow: 0 0 22px #ff159d20;
+}
+
+.logo-purple {
+    box-shadow: 0 0 22px #8a35ff25;
+}
+
+.logo-cyan {
+    box-shadow: 0 0 22px #12dfff20;
+}
+
+
+/* PARTNER TEXT */
+
+.partner-card h3 {
+    color: #fff;
+    font-size: 1.12rem;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.partner-card p {
+    color: #aaaacb;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    min-height: 60px;
+}
+
+.partner-category {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 7px 13px;
+    color: var(--cyan);
+    background: #12dfff12;
+    border: 1px solid #12dfff35;
+    border-radius: 30px;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+
+/* ================================
+   COOPERATION
+================================ */
+
+.cooperation-section {
+    padding: 45px 0 90px;
+}
+
+.cooperation-box {
+    padding: 55px 25px;
+    border-radius: 25px;
+    background:
+        radial-gradient(circle at 10% 20%, #8a35ff25, transparent 40%),
+        radial-gradient(circle at 90% 80%, #ff159d20, transparent 40%),
+        #10113d;
+    border: 1px solid #8a35ff50;
+    box-shadow: 0 0 35px #8a35ff12;
+}
+
+.cooperation-icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    border-radius: 20px;
+    background: #ff159d18;
+    color: var(--pink);
+    font-size: 2rem;
+}
+
+.cooperation-box h2 {
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(1.5rem, 4vw, 2.3rem);
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.cooperation-box p {
+    max-width: 680px;
+    margin: 0 auto 25px;
+    color: #c0bfdc;
+    line-height: 1.8;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.footer-line {
+    border-color: #ffffff20;
+    margin: 22px 0;
+}
+
+.copyright {
+    color: #777795;
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 767px) {
+
+    .partners-hero {
+        min-height: 430px;
+        padding: 130px 15px 70px;
+    }
+
+    .partners-intro {
+        font-size: 0.92rem;
+    }
+
+    .partners-section {
+        padding: 55px 0;
+    }
+
+    .partner-card {
+        min-height: 350px;
+    }
+
+    .partner-logo {
+        height: 155px;
+    }
+
+    .cooperation-section {
+        padding: 20px 0 60px;
+    }
+
+    .cooperation-box {
+        padding: 40px 20px;
+    }
+}
